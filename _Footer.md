@@ -5,7 +5,7 @@ https://dev.classmethod.jp/articles/avfoundation-opencv-findcontours/
 
 https://tatsy.github.io/programming-for-beginners/python/figure-detection/
 
-は助けになる.要は直線近似と、角が4つであること。
+は助けになる。要は直線近似と、角が4つであること。
 
 `cv::approxPolyDP(~~~);`
     と  `if (approx.size() == 4) {}`
