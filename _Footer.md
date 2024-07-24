@@ -10,4 +10,6 @@ https://tatsy.github.io/programming-for-beginners/python/figure-detection/
 `cv::approxPolyDP(~~~);`
     と  `if (approx.size() == 4) {}`
 
-角度の変換はいかほどに必要だろうか？
+角度の変換はいかほどに必要だろうか？`cv::approxPolyDP`の説明はここを参照できる。
+
+http://opencv.jp/opencv-2svn/cpp/structural_analysis_and_shape_descriptors.html
