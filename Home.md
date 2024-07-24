@@ -1,2 +1,3 @@
-Welcome to the opencv_training wiki!
-メモ用であり、ほとんどが多くの他社のサイトを参考にしている
+Welcome to the opencv_training map!
+
+メモ用であり、ほとんどが多くの尊敬すべき他者のサイトを参考にしている
